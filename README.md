@@ -4,7 +4,7 @@ A read-only, local Holy Grail tracker in Go for **Diablo II: Lord of Destruction
 ## Milestone 1
 - PlugY shared stash `.sss` versions 01 and 02; legacy and modern page headers.
 - Classic variable-length item decoding, including sets, uniques, runewords, and socketed contents.
-- Embedded version-specific catalog: 385 unique variants, 127 set pieces, 77 runewords.
+- Embedded version-specific catalog: 375 uniques, 127 set pieces, 77 runewords.
 - Native directory notifications with configurable debounce, automatic retry after failed scans, and atomic file replacement support.
 - HC/SC selection; currently owned and ever found tracking.
 - JSON history, separated by version, HC/SC, scope, and save directory.
@@ -57,8 +57,8 @@ Relative paths resolve from the configuration file's directory.
 - `owned` reflects the latest complete successful scan.
 - `ever-found` is the union of successful scans since tracking began. It cannot recover items lost before the tracker first observed them.
 - Moving to another save directory starts a separate history profile.
-- Runes are decoded but excluded from tracking. Total items and the progress bar combine uniques and sets (512); runewords are counted separately by decoded identity.
-- Rainbow Facets count as eight element/trigger variants. Other class variants, ethereal versions, and duplicate copies do not add catalog entries.
+- Runes are decoded but excluded from tracking. Total items and the progress bar combine uniques and sets (502); runewords are counted separately by decoded identity.
+- Rainbow Facets count as four elements; death and level-up variants share completion. Other class variants, ethereal versions, and duplicate copies do not add catalog entries.
 - Ladder runewords are included for PlugY; whether you can create them depends on your PlugY settings.
 
 ```sh
@@ -87,4 +87,4 @@ A real, known-content PlugY stash is still required for acceptance testing. Use 
 See [architecture](docs/ARCHITECTURE.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## Updated desktop build
-Use bin/d2grail-desktop-v2.exe for the uniques + sets total and rune-free tracking. Close the previous app before opening this build. Existing history and saved settings are reused.
+Use bin/d2grail-desktop-v3.exe for the 502-item total matching clean_grail.xlsx (375 uniques + 127 set pieces). Close the previous app before opening this build. Existing history and saved settings are reused.

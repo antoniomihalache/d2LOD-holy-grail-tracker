@@ -15,6 +15,8 @@ Name-to-binary-ID maps come from the pinned MIT-licensed decoder. Availability w
 
 The LoD 1.13 content list is used for the 1.14d catalog. It includes Annihilus, Gheed's Fortune, and Hellfire Torch. D2R additions are absent. Disabled old Azurewrath and Constricting Ring entries are excluded, as are unused rows. Disabled runewords Winter (124) and Plague (131) are excluded. Harmony and Hsarus/Milabrega display spellings were corrected. Facets 392–395 are lightning/cold/fire/poison on death; 396–399 are the corresponding level-up variants.
 
-Catalog totals: 385 unique variants, 127 set pieces, 77 runewords. It is a game-version catalog, not a guarantee that every entry can drop under every PlugY configuration.
+Catalog totals: 375 uniques, 127 set pieces, 77 runewords. It is a game-version catalog, not a guarantee that every entry can drop under every PlugY configuration.
 
 Diablo II and item names identify the game and factual items. No Blizzard artwork, sound, logos, fonts, or other media assets are shipped. Synthetic test records were created solely to exercise parsers and are not intended as playable saves.
+
+The six quest unique records (123–128) are excluded from grail completion. Facets retain binary IDs in decoded items, but IDs 396–399 map to 392–395 for progress and historical tracking. This yields 375 unique entries + 127 set pieces = 502 items, with 77 runewords tracked separately.

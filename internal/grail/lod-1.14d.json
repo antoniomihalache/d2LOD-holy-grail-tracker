@@ -612,36 +612,6 @@
       "category": "unique"
     },
     {
-      "id": "unique:123",
-      "name": "Amulet of the Viper",
-      "category": "unique"
-    },
-    {
-      "id": "unique:124",
-      "name": "Staff of Kings",
-      "category": "unique"
-    },
-    {
-      "id": "unique:125",
-      "name": "Horadric Staff",
-      "category": "unique"
-    },
-    {
-      "id": "unique:126",
-      "name": "Hell Forge Hammer",
-      "category": "unique"
-    },
-    {
-      "id": "unique:127",
-      "name": "Khalim's Flail",
-      "category": "unique"
-    },
-    {
-      "id": "unique:128",
-      "name": "Super Khalim's Flail",
-      "category": "unique"
-    },
-    {
       "id": "unique:129",
       "name": "Coldkill",
       "category": "unique"
@@ -1883,42 +1853,22 @@
     },
     {
       "id": "unique:392",
-      "name": "Rainbow Facet (Lightning / death)",
+      "name": "Rainbow Facet (Lightning)",
       "category": "unique"
     },
     {
       "id": "unique:393",
-      "name": "Rainbow Facet (Cold / death)",
+      "name": "Rainbow Facet (Cold)",
       "category": "unique"
     },
     {
       "id": "unique:394",
-      "name": "Rainbow Facet (Fire / death)",
+      "name": "Rainbow Facet (Fire)",
       "category": "unique"
     },
     {
       "id": "unique:395",
-      "name": "Rainbow Facet (Poison / death)",
-      "category": "unique"
-    },
-    {
-      "id": "unique:396",
-      "name": "Rainbow Facet (Lightning / level-up)",
-      "category": "unique"
-    },
-    {
-      "id": "unique:397",
-      "name": "Rainbow Facet (Cold / level-up)",
-      "category": "unique"
-    },
-    {
-      "id": "unique:398",
-      "name": "Rainbow Facet (Fire / level-up)",
-      "category": "unique"
-    },
-    {
-      "id": "unique:399",
-      "name": "Rainbow Facet (Poison / level-up)",
+      "name": "Rainbow Facet (Poison)",
       "category": "unique"
     },
     {

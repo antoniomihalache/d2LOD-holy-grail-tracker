@@ -32,7 +32,7 @@ fsnotify -> debounce / retry -> tracker.Scan
 ## Catalog identity
 Stable keys are `unique:<binary ID>`, `set:<binary ID>`, `runeword:<binary ID>`. Display names never drive matching. Membership, not item count, determines completion. Runes are decoded but excluded from the catalog and tracking. Total items combines uniques and sets; runewords have a separate count. Legacy rune history is ignored without deleting it. History separates directories as well as HC/SC, so switching saves does not inherit another grail.
 
-Catalog metadata is limited to names, identifiers, and categories. Numeric variants preserve the eight Rainbow Facets. See provenance in THIRD_PARTY_NOTICES.md.
+Catalog metadata is limited to names, identifiers, and categories. The eight binary Rainbow Facet variants map to four element entries. Legacy history is folded into those entries without deleting it. Quest uniques 123–128 are excluded. See provenance in THIRD_PARTY_NOTICES.md.
 
 ## Parsing constraints
 The upstream decoder is adapted rather than rewritten; its license is retained. The adapter catches malformed-input panics and returns errors. Truncation and trailing bytes fail the entire stash. This is structural validation, not a proof that an item is legitimately obtainable or a game-authored save.
