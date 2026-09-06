@@ -1,0 +1,2950 @@
+{
+  "version": "lod-1.14d",
+  "entries": [
+    {
+      "id": "unique:0",
+      "name": "The Gnasher",
+      "category": "unique"
+    },
+    {
+      "id": "unique:1",
+      "name": "Deathspade",
+      "category": "unique"
+    },
+    {
+      "id": "unique:2",
+      "name": "Bladebone",
+      "category": "unique"
+    },
+    {
+      "id": "unique:3",
+      "name": "Skull splitter",
+      "category": "unique"
+    },
+    {
+      "id": "unique:4",
+      "name": "Rakescar",
+      "category": "unique"
+    },
+    {
+      "id": "unique:5",
+      "name": "Axe of Fechmar",
+      "category": "unique"
+    },
+    {
+      "id": "unique:6",
+      "name": "Goreshovel",
+      "category": "unique"
+    },
+    {
+      "id": "unique:7",
+      "name": "The Chiefthan",
+      "category": "unique"
+    },
+    {
+      "id": "unique:8",
+      "name": "Brainhew",
+      "category": "unique"
+    },
+    {
+      "id": "unique:9",
+      "name": "Humongous",
+      "category": "unique"
+    },
+    {
+      "id": "unique:10",
+      "name": "Torch of Iros",
+      "category": "unique"
+    },
+    {
+      "id": "unique:11",
+      "name": "Maelstorm",
+      "category": "unique"
+    },
+    {
+      "id": "unique:12",
+      "name": "Gravenspine",
+      "category": "unique"
+    },
+    {
+      "id": "unique:13",
+      "name": "Umes Lament",
+      "category": "unique"
+    },
+    {
+      "id": "unique:14",
+      "name": "Felloak",
+      "category": "unique"
+    },
+    {
+      "id": "unique:15",
+      "name": "Knell Striker",
+      "category": "unique"
+    },
+    {
+      "id": "unique:16",
+      "name": "Rusthandle",
+      "category": "unique"
+    },
+    {
+      "id": "unique:17",
+      "name": "Stormeye",
+      "category": "unique"
+    },
+    {
+      "id": "unique:18",
+      "name": "Stoutnail",
+      "category": "unique"
+    },
+    {
+      "id": "unique:19",
+      "name": "Crushflange",
+      "category": "unique"
+    },
+    {
+      "id": "unique:20",
+      "name": "Bloodrise",
+      "category": "unique"
+    },
+    {
+      "id": "unique:21",
+      "name": "The Generals Tan Do Li Ga",
+      "category": "unique"
+    },
+    {
+      "id": "unique:22",
+      "name": "Ironstone",
+      "category": "unique"
+    },
+    {
+      "id": "unique:23",
+      "name": "Bonesnap",
+      "category": "unique"
+    },
+    {
+      "id": "unique:24",
+      "name": "Steeldriver",
+      "category": "unique"
+    },
+    {
+      "id": "unique:25",
+      "name": "Rixot's Keen",
+      "category": "unique"
+    },
+    {
+      "id": "unique:26",
+      "name": "Blood Crescent",
+      "category": "unique"
+    },
+    {
+      "id": "unique:27",
+      "name": "Skewer of Krintiz",
+      "category": "unique"
+    },
+    {
+      "id": "unique:28",
+      "name": "Gleamscythe",
+      "category": "unique"
+    },
+    {
+      "id": "unique:30",
+      "name": "Griswold's Edge",
+      "category": "unique"
+    },
+    {
+      "id": "unique:31",
+      "name": "Hellplague",
+      "category": "unique"
+    },
+    {
+      "id": "unique:32",
+      "name": "Culwens Point",
+      "category": "unique"
+    },
+    {
+      "id": "unique:33",
+      "name": "Shadowfang",
+      "category": "unique"
+    },
+    {
+      "id": "unique:34",
+      "name": "Soulflay",
+      "category": "unique"
+    },
+    {
+      "id": "unique:35",
+      "name": "Kinemils Awl",
+      "category": "unique"
+    },
+    {
+      "id": "unique:36",
+      "name": "Blacktongue",
+      "category": "unique"
+    },
+    {
+      "id": "unique:37",
+      "name": "Ripsaw",
+      "category": "unique"
+    },
+    {
+      "id": "unique:38",
+      "name": "The Patriarch",
+      "category": "unique"
+    },
+    {
+      "id": "unique:39",
+      "name": "Gull",
+      "category": "unique"
+    },
+    {
+      "id": "unique:40",
+      "name": "The Diggler",
+      "category": "unique"
+    },
+    {
+      "id": "unique:41",
+      "name": "The Jade Tan Do",
+      "category": "unique"
+    },
+    {
+      "id": "unique:42",
+      "name": "Spectral Shard",
+      "category": "unique"
+    },
+    {
+      "id": "unique:43",
+      "name": "The Dragon Chang",
+      "category": "unique"
+    },
+    {
+      "id": "unique:44",
+      "name": "Razortine",
+      "category": "unique"
+    },
+    {
+      "id": "unique:45",
+      "name": "Bloodthief",
+      "category": "unique"
+    },
+    {
+      "id": "unique:46",
+      "name": "Lance of Yaggai",
+      "category": "unique"
+    },
+    {
+      "id": "unique:47",
+      "name": "The Tannr Gorerod",
+      "category": "unique"
+    },
+    {
+      "id": "unique:48",
+      "name": "Dimoaks Hew",
+      "category": "unique"
+    },
+    {
+      "id": "unique:49",
+      "name": "Steelgoad",
+      "category": "unique"
+    },
+    {
+      "id": "unique:50",
+      "name": "Soul Harvest",
+      "category": "unique"
+    },
+    {
+      "id": "unique:51",
+      "name": "The Battlebranch",
+      "category": "unique"
+    },
+    {
+      "id": "unique:52",
+      "name": "Woestave",
+      "category": "unique"
+    },
+    {
+      "id": "unique:53",
+      "name": "The Grim Reaper",
+      "category": "unique"
+    },
+    {
+      "id": "unique:54",
+      "name": "Bane Ash",
+      "category": "unique"
+    },
+    {
+      "id": "unique:55",
+      "name": "Serpent Lord",
+      "category": "unique"
+    },
+    {
+      "id": "unique:56",
+      "name": "Spire of Lazarus",
+      "category": "unique"
+    },
+    {
+      "id": "unique:57",
+      "name": "The Salamander",
+      "category": "unique"
+    },
+    {
+      "id": "unique:58",
+      "name": "The Iron Jang Bong",
+      "category": "unique"
+    },
+    {
+      "id": "unique:59",
+      "name": "Pluckeye",
+      "category": "unique"
+    },
+    {
+      "id": "unique:60",
+      "name": "Witherstring",
+      "category": "unique"
+    },
+    {
+      "id": "unique:61",
+      "name": "Raven Claw",
+      "category": "unique"
+    },
+    {
+      "id": "unique:62",
+      "name": "Rogue's Bow",
+      "category": "unique"
+    },
+    {
+      "id": "unique:63",
+      "name": "Stormstrike",
+      "category": "unique"
+    },
+    {
+      "id": "unique:64",
+      "name": "Wizendraw",
+      "category": "unique"
+    },
+    {
+      "id": "unique:65",
+      "name": "Hellclap",
+      "category": "unique"
+    },
+    {
+      "id": "unique:66",
+      "name": "Blastbark",
+      "category": "unique"
+    },
+    {
+      "id": "unique:67",
+      "name": "Leadcrow",
+      "category": "unique"
+    },
+    {
+      "id": "unique:68",
+      "name": "Ichorsting",
+      "category": "unique"
+    },
+    {
+      "id": "unique:69",
+      "name": "Hellcast",
+      "category": "unique"
+    },
+    {
+      "id": "unique:70",
+      "name": "Doomslinger",
+      "category": "unique"
+    },
+    {
+      "id": "unique:71",
+      "name": "Biggin's Bonnet",
+      "category": "unique"
+    },
+    {
+      "id": "unique:72",
+      "name": "Tarnhelm",
+      "category": "unique"
+    },
+    {
+      "id": "unique:73",
+      "name": "Coif of Glory",
+      "category": "unique"
+    },
+    {
+      "id": "unique:74",
+      "name": "Duskdeep",
+      "category": "unique"
+    },
+    {
+      "id": "unique:75",
+      "name": "Wormskull",
+      "category": "unique"
+    },
+    {
+      "id": "unique:76",
+      "name": "Howltusk",
+      "category": "unique"
+    },
+    {
+      "id": "unique:77",
+      "name": "Undead Crown",
+      "category": "unique"
+    },
+    {
+      "id": "unique:78",
+      "name": "The Face of Horror",
+      "category": "unique"
+    },
+    {
+      "id": "unique:79",
+      "name": "Greyform",
+      "category": "unique"
+    },
+    {
+      "id": "unique:80",
+      "name": "Blinkbat's Form",
+      "category": "unique"
+    },
+    {
+      "id": "unique:81",
+      "name": "The Centurion",
+      "category": "unique"
+    },
+    {
+      "id": "unique:82",
+      "name": "Twitchthroe",
+      "category": "unique"
+    },
+    {
+      "id": "unique:83",
+      "name": "Darkglow",
+      "category": "unique"
+    },
+    {
+      "id": "unique:84",
+      "name": "Hawkmail",
+      "category": "unique"
+    },
+    {
+      "id": "unique:85",
+      "name": "Sparking Mail",
+      "category": "unique"
+    },
+    {
+      "id": "unique:86",
+      "name": "Venom Ward",
+      "category": "unique"
+    },
+    {
+      "id": "unique:87",
+      "name": "Iceblink",
+      "category": "unique"
+    },
+    {
+      "id": "unique:88",
+      "name": "Boneflesh",
+      "category": "unique"
+    },
+    {
+      "id": "unique:89",
+      "name": "Rockfleece",
+      "category": "unique"
+    },
+    {
+      "id": "unique:90",
+      "name": "Rattlecage",
+      "category": "unique"
+    },
+    {
+      "id": "unique:91",
+      "name": "Goldskin",
+      "category": "unique"
+    },
+    {
+      "id": "unique:92",
+      "name": "Victors Silk",
+      "category": "unique"
+    },
+    {
+      "id": "unique:93",
+      "name": "Heavenly Garb",
+      "category": "unique"
+    },
+    {
+      "id": "unique:94",
+      "name": "Pelta Lunata",
+      "category": "unique"
+    },
+    {
+      "id": "unique:95",
+      "name": "Umbral Disk",
+      "category": "unique"
+    },
+    {
+      "id": "unique:96",
+      "name": "Stormguild",
+      "category": "unique"
+    },
+    {
+      "id": "unique:97",
+      "name": "Wall of the Eyeless",
+      "category": "unique"
+    },
+    {
+      "id": "unique:98",
+      "name": "Swordback Hold",
+      "category": "unique"
+    },
+    {
+      "id": "unique:99",
+      "name": "Steelclash",
+      "category": "unique"
+    },
+    {
+      "id": "unique:100",
+      "name": "Bverrit Keep",
+      "category": "unique"
+    },
+    {
+      "id": "unique:101",
+      "name": "The Ward",
+      "category": "unique"
+    },
+    {
+      "id": "unique:102",
+      "name": "The Hand of Broc",
+      "category": "unique"
+    },
+    {
+      "id": "unique:103",
+      "name": "Bloodfist",
+      "category": "unique"
+    },
+    {
+      "id": "unique:104",
+      "name": "Chance Guards",
+      "category": "unique"
+    },
+    {
+      "id": "unique:105",
+      "name": "Magefist",
+      "category": "unique"
+    },
+    {
+      "id": "unique:106",
+      "name": "Frostburn",
+      "category": "unique"
+    },
+    {
+      "id": "unique:107",
+      "name": "Hotspur",
+      "category": "unique"
+    },
+    {
+      "id": "unique:108",
+      "name": "Gorefoot",
+      "category": "unique"
+    },
+    {
+      "id": "unique:109",
+      "name": "Treads of Cthon",
+      "category": "unique"
+    },
+    {
+      "id": "unique:110",
+      "name": "Goblin Toe",
+      "category": "unique"
+    },
+    {
+      "id": "unique:111",
+      "name": "Tearhaunch",
+      "category": "unique"
+    },
+    {
+      "id": "unique:112",
+      "name": "Lenymo",
+      "category": "unique"
+    },
+    {
+      "id": "unique:113",
+      "name": "Snakecord",
+      "category": "unique"
+    },
+    {
+      "id": "unique:114",
+      "name": "Nightsmoke",
+      "category": "unique"
+    },
+    {
+      "id": "unique:115",
+      "name": "Goldwrap",
+      "category": "unique"
+    },
+    {
+      "id": "unique:116",
+      "name": "Bladebuckle",
+      "category": "unique"
+    },
+    {
+      "id": "unique:117",
+      "name": "Nokozan Relic",
+      "category": "unique"
+    },
+    {
+      "id": "unique:118",
+      "name": "The Eye of Etlich",
+      "category": "unique"
+    },
+    {
+      "id": "unique:119",
+      "name": "The Mahim-Oak Curio",
+      "category": "unique"
+    },
+    {
+      "id": "unique:120",
+      "name": "Nagelring",
+      "category": "unique"
+    },
+    {
+      "id": "unique:121",
+      "name": "Manald Heal",
+      "category": "unique"
+    },
+    {
+      "id": "unique:122",
+      "name": "The Stone of Jordan",
+      "category": "unique"
+    },
+    {
+      "id": "unique:123",
+      "name": "Amulet of the Viper",
+      "category": "unique"
+    },
+    {
+      "id": "unique:124",
+      "name": "Staff of Kings",
+      "category": "unique"
+    },
+    {
+      "id": "unique:125",
+      "name": "Horadric Staff",
+      "category": "unique"
+    },
+    {
+      "id": "unique:126",
+      "name": "Hell Forge Hammer",
+      "category": "unique"
+    },
+    {
+      "id": "unique:127",
+      "name": "Khalim's Flail",
+      "category": "unique"
+    },
+    {
+      "id": "unique:128",
+      "name": "Super Khalim's Flail",
+      "category": "unique"
+    },
+    {
+      "id": "unique:129",
+      "name": "Coldkill",
+      "category": "unique"
+    },
+    {
+      "id": "unique:130",
+      "name": "Butcher's Pupil",
+      "category": "unique"
+    },
+    {
+      "id": "unique:131",
+      "name": "Islestrike",
+      "category": "unique"
+    },
+    {
+      "id": "unique:132",
+      "name": "Pompe's Wrath",
+      "category": "unique"
+    },
+    {
+      "id": "unique:133",
+      "name": "Guardian Naga",
+      "category": "unique"
+    },
+    {
+      "id": "unique:134",
+      "name": "Warlord's Trust",
+      "category": "unique"
+    },
+    {
+      "id": "unique:135",
+      "name": "Spellsteel",
+      "category": "unique"
+    },
+    {
+      "id": "unique:136",
+      "name": "Stormrider",
+      "category": "unique"
+    },
+    {
+      "id": "unique:137",
+      "name": "Boneslayer Blade",
+      "category": "unique"
+    },
+    {
+      "id": "unique:138",
+      "name": "The Minataur",
+      "category": "unique"
+    },
+    {
+      "id": "unique:139",
+      "name": "Suicide Branch",
+      "category": "unique"
+    },
+    {
+      "id": "unique:140",
+      "name": "Carin Shard",
+      "category": "unique"
+    },
+    {
+      "id": "unique:141",
+      "name": "Arm of King Leoric",
+      "category": "unique"
+    },
+    {
+      "id": "unique:142",
+      "name": "Blackhand Key",
+      "category": "unique"
+    },
+    {
+      "id": "unique:143",
+      "name": "Dark Clan Crusher",
+      "category": "unique"
+    },
+    {
+      "id": "unique:144",
+      "name": "Zakarum's Hand",
+      "category": "unique"
+    },
+    {
+      "id": "unique:145",
+      "name": "The Fetid Sprinkler",
+      "category": "unique"
+    },
+    {
+      "id": "unique:146",
+      "name": "Hand of Blessed Light",
+      "category": "unique"
+    },
+    {
+      "id": "unique:147",
+      "name": "Fleshrender",
+      "category": "unique"
+    },
+    {
+      "id": "unique:148",
+      "name": "Sureshrill Frost",
+      "category": "unique"
+    },
+    {
+      "id": "unique:149",
+      "name": "Moonfall",
+      "category": "unique"
+    },
+    {
+      "id": "unique:150",
+      "name": "Baezil's Vortex",
+      "category": "unique"
+    },
+    {
+      "id": "unique:151",
+      "name": "Earthshaker",
+      "category": "unique"
+    },
+    {
+      "id": "unique:152",
+      "name": "Bloodtree Stump",
+      "category": "unique"
+    },
+    {
+      "id": "unique:153",
+      "name": "The Gavel of Pain",
+      "category": "unique"
+    },
+    {
+      "id": "unique:154",
+      "name": "Bloodletter",
+      "category": "unique"
+    },
+    {
+      "id": "unique:155",
+      "name": "Coldsteel Eye",
+      "category": "unique"
+    },
+    {
+      "id": "unique:156",
+      "name": "Hexfire",
+      "category": "unique"
+    },
+    {
+      "id": "unique:157",
+      "name": "Blade of Ali Baba",
+      "category": "unique"
+    },
+    {
+      "id": "unique:158",
+      "name": "Ginther's Rift",
+      "category": "unique"
+    },
+    {
+      "id": "unique:159",
+      "name": "Headstriker",
+      "category": "unique"
+    },
+    {
+      "id": "unique:160",
+      "name": "Plague Bearer",
+      "category": "unique"
+    },
+    {
+      "id": "unique:161",
+      "name": "The Atlantian",
+      "category": "unique"
+    },
+    {
+      "id": "unique:162",
+      "name": "Crainte Vomir",
+      "category": "unique"
+    },
+    {
+      "id": "unique:163",
+      "name": "Bing Sz Wang",
+      "category": "unique"
+    },
+    {
+      "id": "unique:164",
+      "name": "The Vile Husk",
+      "category": "unique"
+    },
+    {
+      "id": "unique:165",
+      "name": "Cloudcrack",
+      "category": "unique"
+    },
+    {
+      "id": "unique:166",
+      "name": "Todesfaelle Flamme",
+      "category": "unique"
+    },
+    {
+      "id": "unique:167",
+      "name": "Swordguard",
+      "category": "unique"
+    },
+    {
+      "id": "unique:168",
+      "name": "Spineripper",
+      "category": "unique"
+    },
+    {
+      "id": "unique:169",
+      "name": "Heart Carver",
+      "category": "unique"
+    },
+    {
+      "id": "unique:170",
+      "name": "Blackbog's Sharp",
+      "category": "unique"
+    },
+    {
+      "id": "unique:171",
+      "name": "Stormspike",
+      "category": "unique"
+    },
+    {
+      "id": "unique:172",
+      "name": "The Impaler",
+      "category": "unique"
+    },
+    {
+      "id": "unique:173",
+      "name": "Kelpie Snare",
+      "category": "unique"
+    },
+    {
+      "id": "unique:174",
+      "name": "Soulfeast Tine",
+      "category": "unique"
+    },
+    {
+      "id": "unique:175",
+      "name": "Hone Sundan",
+      "category": "unique"
+    },
+    {
+      "id": "unique:176",
+      "name": "Spire of Honor",
+      "category": "unique"
+    },
+    {
+      "id": "unique:177",
+      "name": "The Meat Scraper",
+      "category": "unique"
+    },
+    {
+      "id": "unique:178",
+      "name": "Blackleach Blade",
+      "category": "unique"
+    },
+    {
+      "id": "unique:179",
+      "name": "Athena's Wrath",
+      "category": "unique"
+    },
+    {
+      "id": "unique:180",
+      "name": "Pierre Tombale Couant",
+      "category": "unique"
+    },
+    {
+      "id": "unique:181",
+      "name": "Husoldal Evo",
+      "category": "unique"
+    },
+    {
+      "id": "unique:182",
+      "name": "Grim's Burning Dead",
+      "category": "unique"
+    },
+    {
+      "id": "unique:183",
+      "name": "Razorswitch",
+      "category": "unique"
+    },
+    {
+      "id": "unique:184",
+      "name": "Ribcracker",
+      "category": "unique"
+    },
+    {
+      "id": "unique:185",
+      "name": "Chromatic Ire",
+      "category": "unique"
+    },
+    {
+      "id": "unique:186",
+      "name": "Warpspear",
+      "category": "unique"
+    },
+    {
+      "id": "unique:187",
+      "name": "Skullcollector",
+      "category": "unique"
+    },
+    {
+      "id": "unique:188",
+      "name": "Skystrike",
+      "category": "unique"
+    },
+    {
+      "id": "unique:189",
+      "name": "Riphook",
+      "category": "unique"
+    },
+    {
+      "id": "unique:190",
+      "name": "Kuko Shakaku",
+      "category": "unique"
+    },
+    {
+      "id": "unique:191",
+      "name": "Endlesshail",
+      "category": "unique"
+    },
+    {
+      "id": "unique:192",
+      "name": "Whichwild String",
+      "category": "unique"
+    },
+    {
+      "id": "unique:193",
+      "name": "Cliffkiller",
+      "category": "unique"
+    },
+    {
+      "id": "unique:194",
+      "name": "Magewrath",
+      "category": "unique"
+    },
+    {
+      "id": "unique:195",
+      "name": "Godstrike Arch",
+      "category": "unique"
+    },
+    {
+      "id": "unique:196",
+      "name": "Langer Briser",
+      "category": "unique"
+    },
+    {
+      "id": "unique:197",
+      "name": "Pus Spiter",
+      "category": "unique"
+    },
+    {
+      "id": "unique:198",
+      "name": "Buriza-Do Kyanon",
+      "category": "unique"
+    },
+    {
+      "id": "unique:199",
+      "name": "Demon Machine",
+      "category": "unique"
+    },
+    {
+      "id": "unique:201",
+      "name": "Peasent Crown",
+      "category": "unique"
+    },
+    {
+      "id": "unique:202",
+      "name": "Rockstopper",
+      "category": "unique"
+    },
+    {
+      "id": "unique:203",
+      "name": "Stealskull",
+      "category": "unique"
+    },
+    {
+      "id": "unique:204",
+      "name": "Darksight Helm",
+      "category": "unique"
+    },
+    {
+      "id": "unique:205",
+      "name": "Valkyrie Wing",
+      "category": "unique"
+    },
+    {
+      "id": "unique:206",
+      "name": "Crown of Thieves",
+      "category": "unique"
+    },
+    {
+      "id": "unique:207",
+      "name": "Blckhorn's Face",
+      "category": "unique"
+    },
+    {
+      "id": "unique:208",
+      "name": "Vampire Gaze",
+      "category": "unique"
+    },
+    {
+      "id": "unique:209",
+      "name": "The Spirit Shroud",
+      "category": "unique"
+    },
+    {
+      "id": "unique:210",
+      "name": "Skin of the Vipermagi",
+      "category": "unique"
+    },
+    {
+      "id": "unique:211",
+      "name": "Skin of the Flayed One",
+      "category": "unique"
+    },
+    {
+      "id": "unique:212",
+      "name": "Ironpelt",
+      "category": "unique"
+    },
+    {
+      "id": "unique:213",
+      "name": "Spiritforge",
+      "category": "unique"
+    },
+    {
+      "id": "unique:214",
+      "name": "Crow Caw",
+      "category": "unique"
+    },
+    {
+      "id": "unique:215",
+      "name": "Shaftstop",
+      "category": "unique"
+    },
+    {
+      "id": "unique:216",
+      "name": "Duriel's Shell",
+      "category": "unique"
+    },
+    {
+      "id": "unique:217",
+      "name": "Skullder's Ire",
+      "category": "unique"
+    },
+    {
+      "id": "unique:218",
+      "name": "Guardian Angel",
+      "category": "unique"
+    },
+    {
+      "id": "unique:219",
+      "name": "Toothrow",
+      "category": "unique"
+    },
+    {
+      "id": "unique:220",
+      "name": "Atma's Wail",
+      "category": "unique"
+    },
+    {
+      "id": "unique:221",
+      "name": "Black Hades",
+      "category": "unique"
+    },
+    {
+      "id": "unique:222",
+      "name": "Corpsemourn",
+      "category": "unique"
+    },
+    {
+      "id": "unique:223",
+      "name": "Que-Hegan's Wisdom",
+      "category": "unique"
+    },
+    {
+      "id": "unique:224",
+      "name": "Visceratuant",
+      "category": "unique"
+    },
+    {
+      "id": "unique:225",
+      "name": "Mosers Blessed Circle",
+      "category": "unique"
+    },
+    {
+      "id": "unique:226",
+      "name": "Stormchaser",
+      "category": "unique"
+    },
+    {
+      "id": "unique:227",
+      "name": "Tiamat's Rebuke",
+      "category": "unique"
+    },
+    {
+      "id": "unique:228",
+      "name": "Gerke's Sanctuary",
+      "category": "unique"
+    },
+    {
+      "id": "unique:229",
+      "name": "Radimant's Sphere",
+      "category": "unique"
+    },
+    {
+      "id": "unique:230",
+      "name": "Lidless Wall",
+      "category": "unique"
+    },
+    {
+      "id": "unique:231",
+      "name": "Lance Guard",
+      "category": "unique"
+    },
+    {
+      "id": "unique:232",
+      "name": "Venom Grip",
+      "category": "unique"
+    },
+    {
+      "id": "unique:233",
+      "name": "Gravepalm",
+      "category": "unique"
+    },
+    {
+      "id": "unique:234",
+      "name": "Ghoulhide",
+      "category": "unique"
+    },
+    {
+      "id": "unique:235",
+      "name": "Lavagout",
+      "category": "unique"
+    },
+    {
+      "id": "unique:236",
+      "name": "Hellmouth",
+      "category": "unique"
+    },
+    {
+      "id": "unique:237",
+      "name": "Infernostride",
+      "category": "unique"
+    },
+    {
+      "id": "unique:238",
+      "name": "Waterwalk",
+      "category": "unique"
+    },
+    {
+      "id": "unique:239",
+      "name": "Silkweave",
+      "category": "unique"
+    },
+    {
+      "id": "unique:240",
+      "name": "Wartraveler",
+      "category": "unique"
+    },
+    {
+      "id": "unique:241",
+      "name": "Gorerider",
+      "category": "unique"
+    },
+    {
+      "id": "unique:242",
+      "name": "String of Ears",
+      "category": "unique"
+    },
+    {
+      "id": "unique:243",
+      "name": "Razortail",
+      "category": "unique"
+    },
+    {
+      "id": "unique:244",
+      "name": "Gloomstrap",
+      "category": "unique"
+    },
+    {
+      "id": "unique:245",
+      "name": "Snowclash",
+      "category": "unique"
+    },
+    {
+      "id": "unique:246",
+      "name": "Thundergod's Vigor",
+      "category": "unique"
+    },
+    {
+      "id": "unique:248",
+      "name": "Harlequin Crest",
+      "category": "unique"
+    },
+    {
+      "id": "unique:249",
+      "name": "Veil of Steel",
+      "category": "unique"
+    },
+    {
+      "id": "unique:250",
+      "name": "The Gladiator's Bane",
+      "category": "unique"
+    },
+    {
+      "id": "unique:251",
+      "name": "Arkaine's Valor",
+      "category": "unique"
+    },
+    {
+      "id": "unique:252",
+      "name": "Blackoak Shield",
+      "category": "unique"
+    },
+    {
+      "id": "unique:253",
+      "name": "Stormshield",
+      "category": "unique"
+    },
+    {
+      "id": "unique:254",
+      "name": "Hellslayer",
+      "category": "unique"
+    },
+    {
+      "id": "unique:255",
+      "name": "Messerschmidt's Reaver",
+      "category": "unique"
+    },
+    {
+      "id": "unique:256",
+      "name": "Baranar's Star",
+      "category": "unique"
+    },
+    {
+      "id": "unique:257",
+      "name": "Schaefer's Hammer",
+      "category": "unique"
+    },
+    {
+      "id": "unique:258",
+      "name": "The Cranium Basher",
+      "category": "unique"
+    },
+    {
+      "id": "unique:259",
+      "name": "Lightsabre",
+      "category": "unique"
+    },
+    {
+      "id": "unique:260",
+      "name": "Doombringer",
+      "category": "unique"
+    },
+    {
+      "id": "unique:261",
+      "name": "The Grandfather",
+      "category": "unique"
+    },
+    {
+      "id": "unique:262",
+      "name": "Wizardspike",
+      "category": "unique"
+    },
+    {
+      "id": "unique:264",
+      "name": "Stormspire",
+      "category": "unique"
+    },
+    {
+      "id": "unique:265",
+      "name": "Eaglehorn",
+      "category": "unique"
+    },
+    {
+      "id": "unique:266",
+      "name": "Windforce",
+      "category": "unique"
+    },
+    {
+      "id": "unique:268",
+      "name": "Bul Katho's Wedding Band",
+      "category": "unique"
+    },
+    {
+      "id": "unique:269",
+      "name": "The Cat's Eye",
+      "category": "unique"
+    },
+    {
+      "id": "unique:270",
+      "name": "The Rising Sun",
+      "category": "unique"
+    },
+    {
+      "id": "unique:271",
+      "name": "Crescent Moon",
+      "category": "unique"
+    },
+    {
+      "id": "unique:272",
+      "name": "Mara's Kaleidoscope",
+      "category": "unique"
+    },
+    {
+      "id": "unique:273",
+      "name": "Atma's Scarab",
+      "category": "unique"
+    },
+    {
+      "id": "unique:274",
+      "name": "Dwarf Star",
+      "category": "unique"
+    },
+    {
+      "id": "unique:275",
+      "name": "Raven Frost",
+      "category": "unique"
+    },
+    {
+      "id": "unique:276",
+      "name": "Highlord's Wrath",
+      "category": "unique"
+    },
+    {
+      "id": "unique:277",
+      "name": "Saracen's Chance",
+      "category": "unique"
+    },
+    {
+      "id": "unique:279",
+      "name": "Arreat's Face",
+      "category": "unique"
+    },
+    {
+      "id": "unique:280",
+      "name": "Homunculus",
+      "category": "unique"
+    },
+    {
+      "id": "unique:281",
+      "name": "Titan's Revenge",
+      "category": "unique"
+    },
+    {
+      "id": "unique:282",
+      "name": "Lycander's Aim",
+      "category": "unique"
+    },
+    {
+      "id": "unique:283",
+      "name": "Lycander's Flank",
+      "category": "unique"
+    },
+    {
+      "id": "unique:284",
+      "name": "The Oculus",
+      "category": "unique"
+    },
+    {
+      "id": "unique:285",
+      "name": "Herald of Zakarum",
+      "category": "unique"
+    },
+    {
+      "id": "unique:286",
+      "name": "Bartuc's Cut-Throat",
+      "category": "unique"
+    },
+    {
+      "id": "unique:287",
+      "name": "Jalal's Mane",
+      "category": "unique"
+    },
+    {
+      "id": "unique:288",
+      "name": "The Scalper",
+      "category": "unique"
+    },
+    {
+      "id": "unique:289",
+      "name": "Bloodmoon",
+      "category": "unique"
+    },
+    {
+      "id": "unique:290",
+      "name": "Djinnslayer",
+      "category": "unique"
+    },
+    {
+      "id": "unique:291",
+      "name": "Deathbit",
+      "category": "unique"
+    },
+    {
+      "id": "unique:292",
+      "name": "Warshrike",
+      "category": "unique"
+    },
+    {
+      "id": "unique:293",
+      "name": "Gutsiphon",
+      "category": "unique"
+    },
+    {
+      "id": "unique:294",
+      "name": "Razoredge",
+      "category": "unique"
+    },
+    {
+      "id": "unique:296",
+      "name": "Demon Limb",
+      "category": "unique"
+    },
+    {
+      "id": "unique:297",
+      "name": "Steel Shade",
+      "category": "unique"
+    },
+    {
+      "id": "unique:298",
+      "name": "Tomb Reaver",
+      "category": "unique"
+    },
+    {
+      "id": "unique:299",
+      "name": "Death's Web",
+      "category": "unique"
+    },
+    {
+      "id": "unique:300",
+      "name": "Nature's Peace",
+      "category": "unique"
+    },
+    {
+      "id": "unique:301",
+      "name": "Azurewrath",
+      "category": "unique"
+    },
+    {
+      "id": "unique:302",
+      "name": "Seraph's Hymn",
+      "category": "unique"
+    },
+    {
+      "id": "unique:304",
+      "name": "Fleshripper",
+      "category": "unique"
+    },
+    {
+      "id": "unique:306",
+      "name": "Horizon's Tornado",
+      "category": "unique"
+    },
+    {
+      "id": "unique:307",
+      "name": "Stone Crusher",
+      "category": "unique"
+    },
+    {
+      "id": "unique:308",
+      "name": "Jade Talon",
+      "category": "unique"
+    },
+    {
+      "id": "unique:309",
+      "name": "Shadow Dancer",
+      "category": "unique"
+    },
+    {
+      "id": "unique:310",
+      "name": "Cerebus' Bite",
+      "category": "unique"
+    },
+    {
+      "id": "unique:311",
+      "name": "Tyrael's Might",
+      "category": "unique"
+    },
+    {
+      "id": "unique:312",
+      "name": "Soul Drainer",
+      "category": "unique"
+    },
+    {
+      "id": "unique:313",
+      "name": "Rune Master",
+      "category": "unique"
+    },
+    {
+      "id": "unique:314",
+      "name": "Death Cleaver",
+      "category": "unique"
+    },
+    {
+      "id": "unique:315",
+      "name": "Executioner's Justice",
+      "category": "unique"
+    },
+    {
+      "id": "unique:316",
+      "name": "Stoneraven",
+      "category": "unique"
+    },
+    {
+      "id": "unique:317",
+      "name": "Leviathan",
+      "category": "unique"
+    },
+    {
+      "id": "unique:319",
+      "name": "Wisp Projector",
+      "category": "unique"
+    },
+    {
+      "id": "unique:320",
+      "name": "Gargoyle's Bite",
+      "category": "unique"
+    },
+    {
+      "id": "unique:321",
+      "name": "Lacerator",
+      "category": "unique"
+    },
+    {
+      "id": "unique:322",
+      "name": "Mang Song's Lesson",
+      "category": "unique"
+    },
+    {
+      "id": "unique:323",
+      "name": "Viperfork",
+      "category": "unique"
+    },
+    {
+      "id": "unique:324",
+      "name": "Ethereal Edge",
+      "category": "unique"
+    },
+    {
+      "id": "unique:325",
+      "name": "Demonhorn's Edge",
+      "category": "unique"
+    },
+    {
+      "id": "unique:326",
+      "name": "The Reaper's Toll",
+      "category": "unique"
+    },
+    {
+      "id": "unique:327",
+      "name": "Spiritkeeper",
+      "category": "unique"
+    },
+    {
+      "id": "unique:328",
+      "name": "Hellrack",
+      "category": "unique"
+    },
+    {
+      "id": "unique:329",
+      "name": "Alma Negra",
+      "category": "unique"
+    },
+    {
+      "id": "unique:330",
+      "name": "Darkforce Spawn",
+      "category": "unique"
+    },
+    {
+      "id": "unique:331",
+      "name": "Widowmaker",
+      "category": "unique"
+    },
+    {
+      "id": "unique:332",
+      "name": "Bloodraven's Charge",
+      "category": "unique"
+    },
+    {
+      "id": "unique:333",
+      "name": "Ghostflame",
+      "category": "unique"
+    },
+    {
+      "id": "unique:334",
+      "name": "Shadowkiller",
+      "category": "unique"
+    },
+    {
+      "id": "unique:335",
+      "name": "Gimmershred",
+      "category": "unique"
+    },
+    {
+      "id": "unique:336",
+      "name": "Griffon's Eye",
+      "category": "unique"
+    },
+    {
+      "id": "unique:337",
+      "name": "Windhammer",
+      "category": "unique"
+    },
+    {
+      "id": "unique:338",
+      "name": "Thunderstroke",
+      "category": "unique"
+    },
+    {
+      "id": "unique:340",
+      "name": "Demon's Arch",
+      "category": "unique"
+    },
+    {
+      "id": "unique:341",
+      "name": "Boneflame",
+      "category": "unique"
+    },
+    {
+      "id": "unique:342",
+      "name": "Steelpillar",
+      "category": "unique"
+    },
+    {
+      "id": "unique:343",
+      "name": "Nightwing's Veil",
+      "category": "unique"
+    },
+    {
+      "id": "unique:344",
+      "name": "Crown of Ages",
+      "category": "unique"
+    },
+    {
+      "id": "unique:345",
+      "name": "Andariel's Visage",
+      "category": "unique"
+    },
+    {
+      "id": "unique:347",
+      "name": "Dragonscale",
+      "category": "unique"
+    },
+    {
+      "id": "unique:348",
+      "name": "Steel Carapice",
+      "category": "unique"
+    },
+    {
+      "id": "unique:349",
+      "name": "Medusa's Gaze",
+      "category": "unique"
+    },
+    {
+      "id": "unique:350",
+      "name": "Ravenlore",
+      "category": "unique"
+    },
+    {
+      "id": "unique:351",
+      "name": "Boneshade",
+      "category": "unique"
+    },
+    {
+      "id": "unique:353",
+      "name": "Flamebellow",
+      "category": "unique"
+    },
+    {
+      "id": "unique:354",
+      "name": "Fathom",
+      "category": "unique"
+    },
+    {
+      "id": "unique:355",
+      "name": "Wolfhowl",
+      "category": "unique"
+    },
+    {
+      "id": "unique:356",
+      "name": "Spirit Ward",
+      "category": "unique"
+    },
+    {
+      "id": "unique:357",
+      "name": "Kira's Guardian",
+      "category": "unique"
+    },
+    {
+      "id": "unique:358",
+      "name": "Ormus Robes",
+      "category": "unique"
+    },
+    {
+      "id": "unique:359",
+      "name": "Gheed's Fortune",
+      "category": "unique"
+    },
+    {
+      "id": "unique:360",
+      "name": "Stormlash",
+      "category": "unique"
+    },
+    {
+      "id": "unique:361",
+      "name": "Halaberd's Reign",
+      "category": "unique"
+    },
+    {
+      "id": "unique:363",
+      "name": "Spike Thorn",
+      "category": "unique"
+    },
+    {
+      "id": "unique:364",
+      "name": "Dracul's Grasp",
+      "category": "unique"
+    },
+    {
+      "id": "unique:365",
+      "name": "Frostwind",
+      "category": "unique"
+    },
+    {
+      "id": "unique:366",
+      "name": "Templar's Might",
+      "category": "unique"
+    },
+    {
+      "id": "unique:367",
+      "name": "Eschuta's Temper",
+      "category": "unique"
+    },
+    {
+      "id": "unique:368",
+      "name": "Firelizard's Talons",
+      "category": "unique"
+    },
+    {
+      "id": "unique:369",
+      "name": "Sandstorm Trek",
+      "category": "unique"
+    },
+    {
+      "id": "unique:370",
+      "name": "Marrowwalk",
+      "category": "unique"
+    },
+    {
+      "id": "unique:371",
+      "name": "Heaven's Light",
+      "category": "unique"
+    },
+    {
+      "id": "unique:373",
+      "name": "Arachnid Mesh",
+      "category": "unique"
+    },
+    {
+      "id": "unique:374",
+      "name": "Nosferatu's Coil",
+      "category": "unique"
+    },
+    {
+      "id": "unique:375",
+      "name": "Metalgrid",
+      "category": "unique"
+    },
+    {
+      "id": "unique:376",
+      "name": "Verdugo's Hearty Cord",
+      "category": "unique"
+    },
+    {
+      "id": "unique:378",
+      "name": "Carrion Wind",
+      "category": "unique"
+    },
+    {
+      "id": "unique:379",
+      "name": "Giantskull",
+      "category": "unique"
+    },
+    {
+      "id": "unique:380",
+      "name": "Ironward",
+      "category": "unique"
+    },
+    {
+      "id": "unique:381",
+      "name": "Annihilus",
+      "category": "unique"
+    },
+    {
+      "id": "unique:382",
+      "name": "Arioc's Needle",
+      "category": "unique"
+    },
+    {
+      "id": "unique:383",
+      "name": "Cranebeak",
+      "category": "unique"
+    },
+    {
+      "id": "unique:384",
+      "name": "Nord's Tenderizer",
+      "category": "unique"
+    },
+    {
+      "id": "unique:385",
+      "name": "Earthshifter",
+      "category": "unique"
+    },
+    {
+      "id": "unique:386",
+      "name": "Wraithflight",
+      "category": "unique"
+    },
+    {
+      "id": "unique:387",
+      "name": "Bonehew",
+      "category": "unique"
+    },
+    {
+      "id": "unique:388",
+      "name": "Ondal's Wisdom",
+      "category": "unique"
+    },
+    {
+      "id": "unique:389",
+      "name": "The Reedeemer",
+      "category": "unique"
+    },
+    {
+      "id": "unique:390",
+      "name": "Headhunter's Glory",
+      "category": "unique"
+    },
+    {
+      "id": "unique:391",
+      "name": "Steelrend",
+      "category": "unique"
+    },
+    {
+      "id": "unique:392",
+      "name": "Rainbow Facet (Lightning / death)",
+      "category": "unique"
+    },
+    {
+      "id": "unique:393",
+      "name": "Rainbow Facet (Cold / death)",
+      "category": "unique"
+    },
+    {
+      "id": "unique:394",
+      "name": "Rainbow Facet (Fire / death)",
+      "category": "unique"
+    },
+    {
+      "id": "unique:395",
+      "name": "Rainbow Facet (Poison / death)",
+      "category": "unique"
+    },
+    {
+      "id": "unique:396",
+      "name": "Rainbow Facet (Lightning / level-up)",
+      "category": "unique"
+    },
+    {
+      "id": "unique:397",
+      "name": "Rainbow Facet (Cold / level-up)",
+      "category": "unique"
+    },
+    {
+      "id": "unique:398",
+      "name": "Rainbow Facet (Fire / level-up)",
+      "category": "unique"
+    },
+    {
+      "id": "unique:399",
+      "name": "Rainbow Facet (Poison / level-up)",
+      "category": "unique"
+    },
+    {
+      "id": "unique:400",
+      "name": "Hellfire Torch",
+      "category": "unique"
+    },
+    {
+      "id": "set:0",
+      "name": "Civerb's Ward",
+      "category": "set"
+    },
+    {
+      "id": "set:1",
+      "name": "Civerb's Icon",
+      "category": "set"
+    },
+    {
+      "id": "set:2",
+      "name": "Civerb's Cudgel",
+      "category": "set"
+    },
+    {
+      "id": "set:3",
+      "name": "Hsarus' Iron Heel",
+      "category": "set"
+    },
+    {
+      "id": "set:4",
+      "name": "Hsarus' Iron Fist",
+      "category": "set"
+    },
+    {
+      "id": "set:5",
+      "name": "Hsarus' Iron Stay",
+      "category": "set"
+    },
+    {
+      "id": "set:6",
+      "name": "Cleglaw's Tooth",
+      "category": "set"
+    },
+    {
+      "id": "set:7",
+      "name": "Cleglaw's Claw",
+      "category": "set"
+    },
+    {
+      "id": "set:8",
+      "name": "Cleglaw's Pincers",
+      "category": "set"
+    },
+    {
+      "id": "set:9",
+      "name": "Iratha's Collar",
+      "category": "set"
+    },
+    {
+      "id": "set:10",
+      "name": "Iratha's Cuff",
+      "category": "set"
+    },
+    {
+      "id": "set:11",
+      "name": "Iratha's Coil",
+      "category": "set"
+    },
+    {
+      "id": "set:12",
+      "name": "Iratha's Cord",
+      "category": "set"
+    },
+    {
+      "id": "set:13",
+      "name": "Isenhart's Lightbrand",
+      "category": "set"
+    },
+    {
+      "id": "set:14",
+      "name": "Isenhart's Parry",
+      "category": "set"
+    },
+    {
+      "id": "set:15",
+      "name": "Isenhart's Case",
+      "category": "set"
+    },
+    {
+      "id": "set:16",
+      "name": "Isenhart's Horns",
+      "category": "set"
+    },
+    {
+      "id": "set:17",
+      "name": "Vidala's Barb",
+      "category": "set"
+    },
+    {
+      "id": "set:18",
+      "name": "Vidala's Fetlock",
+      "category": "set"
+    },
+    {
+      "id": "set:19",
+      "name": "Vidala's Ambush",
+      "category": "set"
+    },
+    {
+      "id": "set:20",
+      "name": "Vidala's Snare",
+      "category": "set"
+    },
+    {
+      "id": "set:21",
+      "name": "Milabrega's Orb",
+      "category": "set"
+    },
+    {
+      "id": "set:22",
+      "name": "Milabrega's Rod",
+      "category": "set"
+    },
+    {
+      "id": "set:23",
+      "name": "Milabrega's Diadem",
+      "category": "set"
+    },
+    {
+      "id": "set:24",
+      "name": "Milabrega's Robe",
+      "category": "set"
+    },
+    {
+      "id": "set:25",
+      "name": "Cathan's Rule",
+      "category": "set"
+    },
+    {
+      "id": "set:26",
+      "name": "Cathan's Mesh",
+      "category": "set"
+    },
+    {
+      "id": "set:27",
+      "name": "Cathan's Visage",
+      "category": "set"
+    },
+    {
+      "id": "set:28",
+      "name": "Cathan's Sigil",
+      "category": "set"
+    },
+    {
+      "id": "set:29",
+      "name": "Cathan's Seal",
+      "category": "set"
+    },
+    {
+      "id": "set:30",
+      "name": "Tancred's Crowbill",
+      "category": "set"
+    },
+    {
+      "id": "set:31",
+      "name": "Tancred's Spine",
+      "category": "set"
+    },
+    {
+      "id": "set:32",
+      "name": "Tancred's Hobnails",
+      "category": "set"
+    },
+    {
+      "id": "set:33",
+      "name": "Tancred's Weird",
+      "category": "set"
+    },
+    {
+      "id": "set:34",
+      "name": "Tancred's Skull",
+      "category": "set"
+    },
+    {
+      "id": "set:35",
+      "name": "Sigon's Gage",
+      "category": "set"
+    },
+    {
+      "id": "set:36",
+      "name": "Sigon's Visor",
+      "category": "set"
+    },
+    {
+      "id": "set:37",
+      "name": "Sigon's Shelter",
+      "category": "set"
+    },
+    {
+      "id": "set:38",
+      "name": "Sigon's Sabot",
+      "category": "set"
+    },
+    {
+      "id": "set:39",
+      "name": "Sigon's Wrap",
+      "category": "set"
+    },
+    {
+      "id": "set:40",
+      "name": "Sigon's Guard",
+      "category": "set"
+    },
+    {
+      "id": "set:41",
+      "name": "Infernal Cranium",
+      "category": "set"
+    },
+    {
+      "id": "set:42",
+      "name": "Infernal Torch",
+      "category": "set"
+    },
+    {
+      "id": "set:43",
+      "name": "Infernal Sign",
+      "category": "set"
+    },
+    {
+      "id": "set:44",
+      "name": "Berserker's Headgear",
+      "category": "set"
+    },
+    {
+      "id": "set:45",
+      "name": "Berserker's Hauberk",
+      "category": "set"
+    },
+    {
+      "id": "set:46",
+      "name": "Berserker's Hatchet",
+      "category": "set"
+    },
+    {
+      "id": "set:47",
+      "name": "Death's Hand",
+      "category": "set"
+    },
+    {
+      "id": "set:48",
+      "name": "Death's Guard",
+      "category": "set"
+    },
+    {
+      "id": "set:49",
+      "name": "Death's Touch",
+      "category": "set"
+    },
+    {
+      "id": "set:50",
+      "name": "Angelic Sickle",
+      "category": "set"
+    },
+    {
+      "id": "set:51",
+      "name": "Angelic Mantle",
+      "category": "set"
+    },
+    {
+      "id": "set:52",
+      "name": "Angelic Halo",
+      "category": "set"
+    },
+    {
+      "id": "set:53",
+      "name": "Angelic Wings",
+      "category": "set"
+    },
+    {
+      "id": "set:54",
+      "name": "Arctic Horn",
+      "category": "set"
+    },
+    {
+      "id": "set:55",
+      "name": "Arctic Furs",
+      "category": "set"
+    },
+    {
+      "id": "set:56",
+      "name": "Arctic Binding",
+      "category": "set"
+    },
+    {
+      "id": "set:57",
+      "name": "Arctic Mitts",
+      "category": "set"
+    },
+    {
+      "id": "set:58",
+      "name": "Arcanna's Sign",
+      "category": "set"
+    },
+    {
+      "id": "set:59",
+      "name": "Arcanna's Deathwand",
+      "category": "set"
+    },
+    {
+      "id": "set:60",
+      "name": "Arcanna's Head",
+      "category": "set"
+    },
+    {
+      "id": "set:61",
+      "name": "Arcanna's Flesh",
+      "category": "set"
+    },
+    {
+      "id": "set:62",
+      "name": "Natalya's Totem",
+      "category": "set"
+    },
+    {
+      "id": "set:63",
+      "name": "Natalya's Mark",
+      "category": "set"
+    },
+    {
+      "id": "set:64",
+      "name": "Natalya's Shadow",
+      "category": "set"
+    },
+    {
+      "id": "set:65",
+      "name": "Natalya's Soul",
+      "category": "set"
+    },
+    {
+      "id": "set:66",
+      "name": "Aldur's Stony Gaze",
+      "category": "set"
+    },
+    {
+      "id": "set:67",
+      "name": "Aldur's Deception",
+      "category": "set"
+    },
+    {
+      "id": "set:68",
+      "name": "Aldur's Rhythm",
+      "category": "set"
+    },
+    {
+      "id": "set:69",
+      "name": "Aldur's Advance",
+      "category": "set"
+    },
+    {
+      "id": "set:70",
+      "name": "Immortal King's Will",
+      "category": "set"
+    },
+    {
+      "id": "set:71",
+      "name": "Immortal King's Soul Cage",
+      "category": "set"
+    },
+    {
+      "id": "set:72",
+      "name": "Immortal King's Detail",
+      "category": "set"
+    },
+    {
+      "id": "set:73",
+      "name": "Immortal King's Forge",
+      "category": "set"
+    },
+    {
+      "id": "set:74",
+      "name": "Immortal King's Pillar",
+      "category": "set"
+    },
+    {
+      "id": "set:75",
+      "name": "Immortal King's Stone Crusher",
+      "category": "set"
+    },
+    {
+      "id": "set:76",
+      "name": "Tal Rasha's Fine-Spun Cloth",
+      "category": "set"
+    },
+    {
+      "id": "set:77",
+      "name": "Tal Rasha's Adjudication",
+      "category": "set"
+    },
+    {
+      "id": "set:78",
+      "name": "Tal Rasha's Lidless Eye",
+      "category": "set"
+    },
+    {
+      "id": "set:79",
+      "name": "Tal Rasha's Guardianship",
+      "category": "set"
+    },
+    {
+      "id": "set:80",
+      "name": "Tal Rasha's Horadric Crest",
+      "category": "set"
+    },
+    {
+      "id": "set:81",
+      "name": "Griswold's Valor",
+      "category": "set"
+    },
+    {
+      "id": "set:82",
+      "name": "Griswold's Heart",
+      "category": "set"
+    },
+    {
+      "id": "set:83",
+      "name": "Griswold's Redemption",
+      "category": "set"
+    },
+    {
+      "id": "set:84",
+      "name": "Griswold's Honor",
+      "category": "set"
+    },
+    {
+      "id": "set:85",
+      "name": "Trang-Oul's Guise",
+      "category": "set"
+    },
+    {
+      "id": "set:86",
+      "name": "Trang-Oul's Scales",
+      "category": "set"
+    },
+    {
+      "id": "set:87",
+      "name": "Trang-Oul's Wing",
+      "category": "set"
+    },
+    {
+      "id": "set:88",
+      "name": "Trang-Oul's Claws",
+      "category": "set"
+    },
+    {
+      "id": "set:89",
+      "name": "Trang-Oul's Girth",
+      "category": "set"
+    },
+    {
+      "id": "set:90",
+      "name": "M'avina's True Sight",
+      "category": "set"
+    },
+    {
+      "id": "set:91",
+      "name": "M'avina's Embrace",
+      "category": "set"
+    },
+    {
+      "id": "set:92",
+      "name": "M'avina's Icy Clutch",
+      "category": "set"
+    },
+    {
+      "id": "set:93",
+      "name": "M'avina's Tenet",
+      "category": "set"
+    },
+    {
+      "id": "set:94",
+      "name": "M'avina's Caster",
+      "category": "set"
+    },
+    {
+      "id": "set:95",
+      "name": "Telling of Beads",
+      "category": "set"
+    },
+    {
+      "id": "set:96",
+      "name": "Laying of Hands",
+      "category": "set"
+    },
+    {
+      "id": "set:97",
+      "name": "Rite of Passage",
+      "category": "set"
+    },
+    {
+      "id": "set:98",
+      "name": "Dark Adherent",
+      "category": "set"
+    },
+    {
+      "id": "set:99",
+      "name": "Credendum",
+      "category": "set"
+    },
+    {
+      "id": "set:100",
+      "name": "Dangoon's Teaching",
+      "category": "set"
+    },
+    {
+      "id": "set:101",
+      "name": "Taebaek's Glory",
+      "category": "set"
+    },
+    {
+      "id": "set:102",
+      "name": "Haemosu's Adament",
+      "category": "set"
+    },
+    {
+      "id": "set:103",
+      "name": "Ondal's Almighty",
+      "category": "set"
+    },
+    {
+      "id": "set:104",
+      "name": "Guillaume's Face",
+      "category": "set"
+    },
+    {
+      "id": "set:105",
+      "name": "Wilhelm's Pride",
+      "category": "set"
+    },
+    {
+      "id": "set:106",
+      "name": "Magnus' Skin",
+      "category": "set"
+    },
+    {
+      "id": "set:107",
+      "name": "Wihtstan's Guard",
+      "category": "set"
+    },
+    {
+      "id": "set:108",
+      "name": "Hwanin's Splendor",
+      "category": "set"
+    },
+    {
+      "id": "set:109",
+      "name": "Hwanin's Refuge",
+      "category": "set"
+    },
+    {
+      "id": "set:110",
+      "name": "Hwanin's Blessing",
+      "category": "set"
+    },
+    {
+      "id": "set:111",
+      "name": "Hwanin's Justice",
+      "category": "set"
+    },
+    {
+      "id": "set:112",
+      "name": "Sazabi's Cobalt Redeemer",
+      "category": "set"
+    },
+    {
+      "id": "set:113",
+      "name": "Sazabi's Ghost Liberator",
+      "category": "set"
+    },
+    {
+      "id": "set:114",
+      "name": "Sazabi's Mental Sheath",
+      "category": "set"
+    },
+    {
+      "id": "set:115",
+      "name": "Bul-Katho's Sacred Charge",
+      "category": "set"
+    },
+    {
+      "id": "set:116",
+      "name": "Bul-Katho's Tribal Guardian",
+      "category": "set"
+    },
+    {
+      "id": "set:117",
+      "name": "Cow King's Horns",
+      "category": "set"
+    },
+    {
+      "id": "set:118",
+      "name": "Cow King's Hide",
+      "category": "set"
+    },
+    {
+      "id": "set:119",
+      "name": "Cow King's Hooves",
+      "category": "set"
+    },
+    {
+      "id": "set:120",
+      "name": "Naj's Puzzler",
+      "category": "set"
+    },
+    {
+      "id": "set:121",
+      "name": "Naj's Light Plate",
+      "category": "set"
+    },
+    {
+      "id": "set:122",
+      "name": "Naj's Circlet",
+      "category": "set"
+    },
+    {
+      "id": "set:123",
+      "name": "Sander's Paragon",
+      "category": "set"
+    },
+    {
+      "id": "set:124",
+      "name": "Sander's Riprap",
+      "category": "set"
+    },
+    {
+      "id": "set:125",
+      "name": "Sander's Taboo",
+      "category": "set"
+    },
+    {
+      "id": "set:126",
+      "name": "Sander's Superstition",
+      "category": "set"
+    },
+    {
+      "id": "runeword:27",
+      "name": "Ancient's Pledge",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:30",
+      "name": "Beast",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:32",
+      "name": "Black",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:34",
+      "name": "Bone",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:35",
+      "name": "Bramble",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:36",
+      "name": "Brand",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:37",
+      "name": "Breath of the Dying",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:39",
+      "name": "Call to Arms",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:40",
+      "name": "Chains of Honor",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:42",
+      "name": "Chaos",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:43",
+      "name": "Crescent Moon",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:46",
+      "name": "Death",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:51",
+      "name": "Destruction",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:52",
+      "name": "Doom",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:53",
+      "name": "Dragon",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:55",
+      "name": "Dream",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:56",
+      "name": "Duress",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:57",
+      "name": "Edge",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:59",
+      "name": "Enigma",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:60",
+      "name": "Enlightenment",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:62",
+      "name": "Eternity",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:63",
+      "name": "Exile",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:64",
+      "name": "Faith",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:65",
+      "name": "Famine",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:67",
+      "name": "Fortitude",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:70",
+      "name": "Fury",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:71",
+      "name": "Gloom",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:73",
+      "name": "Grief",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:74",
+      "name": "Hand of Justice",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:75",
+      "name": "Harmony",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:77",
+      "name": "Heart of the Oak",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:80",
+      "name": "Holy Thunder",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:81",
+      "name": "Honor",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:85",
+      "name": "Ice",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:86",
+      "name": "Infinity",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:88",
+      "name": "Insight",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:91",
+      "name": "King's Grace",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:92",
+      "name": "Kingslayer",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:95",
+      "name": "Last Wish",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:97",
+      "name": "Lawbringer",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:98",
+      "name": "Leaf",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:100",
+      "name": "Lionheart",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:101",
+      "name": "Lore",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:106",
+      "name": "Malice",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:107",
+      "name": "Melody",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:108",
+      "name": "Memory",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:112",
+      "name": "Myth",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:113",
+      "name": "Nadir",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:116",
+      "name": "Oath",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:117",
+      "name": "Obedience",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:120",
+      "name": "Passion",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:123",
+      "name": "Peace",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:128",
+      "name": "Phoenix",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:134",
+      "name": "Pride",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:135",
+      "name": "Principle",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:137",
+      "name": "Prudence",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:141",
+      "name": "Radiance",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:142",
+      "name": "Rain",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:145",
+      "name": "Rhyme",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:146",
+      "name": "Rift",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:147",
+      "name": "Sanctuary",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:151",
+      "name": "Silence",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:153",
+      "name": "Smoke",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:155",
+      "name": "Spirit",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:156",
+      "name": "Splendor",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:158",
+      "name": "Stealth",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:159",
+      "name": "Steel",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:162",
+      "name": "Stone",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:164",
+      "name": "Strength",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:173",
+      "name": "Treachery",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:179",
+      "name": "Venom",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:185",
+      "name": "Wealth",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:187",
+      "name": "White",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:188",
+      "name": "Wind",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:193",
+      "name": "Wrath",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:195",
+      "name": "Zephyr",
+      "category": "runeword"
+    },
+    {
+      "id": "runeword:2718",
+      "name": "Delirium",
+      "category": "runeword"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "version": "lod-1.14d",
+  "save_dir": "C:/Games/Diablo II/Save",
+  "mode": "hc",
+  "scope": "shared",
+  "tracking": "ever-found",
+  "state_file": "state.json",
+  "debounce_ms": 750
+}
